@@ -1,0 +1,9 @@
+
+{
+  "name": "OmniChannel Copilot",
+  "description": "A sophisticated AI-powered customer support platform for e-commerce, enabling agent creation, knowledge base management, and deep data analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
